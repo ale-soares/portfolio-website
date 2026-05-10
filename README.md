@@ -4,19 +4,21 @@
 [Live version here!](https://www.alesoares.com/)
 
 ## Tools 🛠️
-* React.JS
-* Vite
-* TypeScript
-* Tailwind CSS
-* [tsParticles](https://particles.js.org/)
+
+- React.JS
+- Vite
+- TypeScript
+- Tailwind CSS
 
 ## Credits 👏
-* Inspired by [Brittany Chiang](https://v4.brittanychiang.com/)
-* Icons by [Icons8](https://icons8.com.br/)
+
+- Inspired by [Brittany Chiang](https://v4.brittanychiang.com/)
+- Icons by [Icons8](https://icons8.com.br/)
 
 ## To Do 📝
-* Smooth break from loading state
-* Reduce BG loading time
+
+- Smooth break from loading state
+- Reduce BG loading time
 
 <hr>
 <p>Code, Design and Pixel Art made with ❤️ by me</p>

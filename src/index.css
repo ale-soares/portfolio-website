@@ -1,10 +1,88 @@
 @import "tailwindcss";
 
+* {
+  font-family: "MS Sans Serif 1";
+}
+
+.crt-container {
+  position: relative;
+  overflow: hidden;
+  background: #121010;
+}
+
+.crt-container::before {
+  content: " ";
+  display: block;
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%),
+    linear-gradient(
+      90deg,
+      rgba(255, 0, 0, 0.06),
+      rgba(0, 255, 0, 0.02),
+      rgba(0, 0, 255, 0.06)
+    );
+  z-index: 2;
+  background-size:
+    100% 2px,
+    3px 100%;
+  pointer-events: none;
+}
+
+@keyframes flicker {
+  0% {
+    opacity: 0.27861;
+  }
+  5% {
+    opacity: 0.34769;
+  }
+  10% {
+    opacity: 0.23604;
+  }
+  15% {
+    opacity: 0.10626;
+  }
+  20% {
+    opacity: 0.18128;
+  }
+  25% {
+    opacity: 0.10626;
+  }
+  30% {
+    opacity: 0.18128;
+  }
+  35% {
+    opacity: 0.23604;
+  }
+}
+
+/* Moving Scanline Animation */
+.crt-container::after {
+  content: " ";
+  display: block;
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  background: rgba(18, 16, 16, 0.1);
+  opacity: 0;
+  z-index: 2;
+  pointer-events: none;
+  animation: flicker 0.5s infinite;
+}
+
 @theme {
   --color-theme-blue: #619cfe;
   --color-theme-gray: #292929;
   --color-theme-light-gray: #363636;
   --color-theme-white: #c2c2c2;
+  --color-win95-teal: #008080;
+  --color-win95-gray: #c0c0c0;
+  --color-win95-dark: #000080;
   --font-sans: "Roboto", sans-serif;
   --font-mono: "Cousine", monospace;
   --text-body: 20px;

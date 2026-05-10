@@ -8,7 +8,8 @@ const Navbar = () => {
       <div className="flex justify-end">
         <div className="flex w-40 justify-between">
           {data.map(e => (
-            <Link 
+            <Link
+              key={e.name}
               isIcon={true}
               linkUrl={e.url}
               iconSrc={e.src}

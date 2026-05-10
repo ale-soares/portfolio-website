@@ -1,6 +1,17 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+
+@theme {
+  --color-theme-blue: #619cfe;
+  --color-theme-gray: #292929;
+  --color-theme-light-gray: #363636;
+  --color-theme-white: #c2c2c2;
+  --font-sans: "Roboto", sans-serif;
+  --font-mono: "Cousine", monospace;
+  --text-body: 20px;
+  --text-header: 64px;
+  --text-section: 32px;
+  --text-detail: 14px;
+}
 
 html {
   background-color: #292929;

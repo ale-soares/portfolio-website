@@ -8,7 +8,7 @@ const Projects = () => {
     <div className="mt-20">
       <Subtitle isSectionTitle={true} label="Projects"/>
       {data.map(e => (
-        <div className="mb-4">
+        <div key={e.title} className="mb-4">
           <Card
             titleLabel={e.title}
             titleUrl={e.titleUrl}

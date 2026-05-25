@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import DesktopIcon from "./DesktopIcon";
+import DesktopIcon from "./DesktopIcon/DesktopIcon";
 
 export interface DesktopIconData {
   id: string;

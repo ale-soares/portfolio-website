@@ -15,7 +15,7 @@ const DesktopIcon: React.FC<DesktopIconProps> = ({
 }) => {
   return (
     <button
-      className="flex flex-col items-center gap-1 p-2 w-20 text-center focus:outline-none focus:bg-win95-dark focus:text-white"
+      className="flex flex-col items-center gap-1 p-2 w-20 "
       onDoubleClick={() => onOpen(id)}
       onKeyDown={(e) => {
         if (e.key === "Enter") {
@@ -26,7 +26,7 @@ const DesktopIcon: React.FC<DesktopIconProps> = ({
       <span className="select-none" aria-hidden="true">
         {icon}
       </span>
-      <span className="text-s text-white leading-tight break-words select-none">
+      <span className="text-s text-white leading-tight wrap-break-word select-none">
         {label}
       </span>
     </button>
